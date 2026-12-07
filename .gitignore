@@ -1,0 +1,20 @@
+# make.fun kit and local build artifacts — never committed
+kit/
+bundle.tar.gz
+transcripts.tar.gz
+out/
+test-output/
+test-output-*/
+node_modules/
+.tools/
+temp/
+tmp/
+.makefun/credentials
+makefun-keypair.json
+*.keypair.json
+
+# temporary helper scripts used while capturing and verifying
+capture*.mjs
+shots*.mjs
+serve-local.mjs
+check-*.mjs

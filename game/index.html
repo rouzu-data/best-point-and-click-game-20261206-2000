@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Lantern of Hollowmere — a point-and-click mystery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main id="frame">
+      <section id="stage" aria-label="The Lantern of Hollowmere, an illustrated point and click mystery">
+        <canvas id="scene" width="1280" height="800" role="img" aria-label="Painted scene of Hollowmere harbour at dusk"></canvas>
+
+        <header id="masthead">
+          <div id="brand">
+            <p id="brand-kicker">A HOLLOWMERE MYSTERY</p>
+            <h1 id="brand-title">The Lantern of Hollowmere</h1>
+            <p id="brand-tagline">The beacon is dark. The tide is listening.</p>
+          </div>
+          <div id="chapter">
+            <span id="chapter-label">CHAPTER</span>
+            <span id="chapter-number">I</span>
+            <span id="chapter-name">Hollowmere Docks</span>
+          </div>
+          <div id="chrome">
+            <button id="mute" type="button" aria-pressed="false">Sound on</button>
+            <button id="help" type="button">How to play</button>
+          </div>
+        </header>
+
+        <div id="hint-rail" aria-hidden="true">
+          <span>Click to walk</span><span class="dot">·</span><span>Tab cycles hotspots</span><span class="dot">·</span><span>Enter interacts</span><span class="dot">·</span><span>1–4 inventory</span>
+        </div>
+
+        <div id="cursor" class="hidden" aria-hidden="true">
+          <span id="cursor-ring"></span>
+          <span id="cursor-label"></span>
+        </div>
+
+        <section id="dialogue" aria-live="polite">
+          <div id="portrait" aria-hidden="true">
+            <span id="portrait-sigil">M</span>
+          </div>
+          <div id="dialogue-body">
+            <h2 id="speaker">Mara Vell</h2>
+            <p id="dialogue-text"></p>
+            <div id="dialogue-choices"></div>
+          </div>
+          <p id="dialogue-hint"></p>
+        </section>
+
+        <section id="inventory" aria-label="Inventory">
+          <div id="inventory-tabs">
+            <span class="tab active">Mara's satchel</span>
+            <span class="tab-note">Click an object to carry it · click two to combine</span>
+          </div>
+          <div id="inventory-slots"></div>
+        </section>
+
+        <div id="status" role="status" aria-live="polite"></div>
+
+        <div id="help-overlay" class="hidden">
+          <div id="help-card">
+            <p class="eyebrow">How to play</p>
+            <h2>Walk, look, remember.</h2>
+            <ul>
+              <li><strong>Mouse:</strong> click the ground to walk. Hover a lit shape for its action, then click to use it.</li>
+              <li><strong>Keyboard:</strong> arrow keys or WASD walk. Tab cycles the hotspots. Enter or Space interacts.</li>
+              <li><strong>Inventory:</strong> press 1–5 or click an object to lift it, then use it on the scene. Lift two objects to combine them.</li>
+              <li><strong>Story:</strong> Nessa and Orin remember how you treat them. Read what they give you; the tower asks for it back.</li>
+              <li><strong>M</strong> mutes the sea. <strong>H</strong> opens this card. <strong>Esc</strong> closes or puts an object down.</li>
+            </ul>
+            <button id="help-close" type="button">Back to the harbour</button>
+          </div>
+        </div>
+
+        <div id="boot-note" aria-hidden="true">The Lantern of Hollowmere</div>
+      </section>
+    </main>
+    <script type="module" src="game-controller.js"></script>
+  </body>
+</html>
